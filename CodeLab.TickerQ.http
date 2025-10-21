@@ -1,0 +1,6 @@
+@CodeLab.TickerQ_HostAddress = http://localhost:5275
+
+GET {{CodeLab.TickerQ_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
